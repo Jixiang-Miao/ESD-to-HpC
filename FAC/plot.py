@@ -69,7 +69,7 @@ def main():
         ax.plot(t,p/1000,color=color,ls=ls,lw=2)
         ax.scatter(t[-1],p[-1]/1000,color=color,s=24,zorder=4)
     ax.set(xlabel='Time from departure (s)',ylabel='Position (km)',xlim=(0,300),ylim=(0,10.6))
-    ax.set_title('(a)  Handover outcomes without disturbance',loc='left',fontsize=10,pad=9)
+    ax.set_title('(a)  Handover outcomes without disturbance',loc='center',fontsize=10,pad=9,fontweight='bold')
     ax.scatter([120],[4],color='#172B40',s=20,zorder=5)
     ax.annotate('Request at 120 s',(120,4),(14,6.55),arrowprops=dict(arrowstyle='-',lw=.8))
     ax.text(150,9.55,f'Accepted   {data("accept_zero")[1,-1]/1000:.2f} km',color=blue)
@@ -82,7 +82,7 @@ def main():
         bx.text(t[-1]-119,5000-p[-1]+(20 if c=='minus' else 0),f'{5000-p[-1]:.1f}',va='center',color=color)
     bx.legend(frameon=False,title='Disturbance (m/s²)',loc='upper right')
     bx.set(xlabel='Time since braking began (s)',ylabel='Distance to sector end (m)',xlim=(0,53),ylim=(0,1050))
-    bx.set_title('(b)  Braking in either sector',loc='left',fontsize=10,pad=9)
+    bx.set_title('(b)  Braking in either sector',loc='center',fontsize=10,pad=9,fontweight='bold')
     for ext in ['png','pdf']:
         path = base / 'figures' / ('handover.' + ext)
         fig.savefig(path, dpi=240)

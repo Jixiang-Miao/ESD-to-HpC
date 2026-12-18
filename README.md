@@ -45,6 +45,12 @@ This project implements a tool for automatically translating Extended Sequence D
    python sim_test.py
    ```
    This automatically processes multiple case files in the `example/` directory.
+7. Run handover failure, disturbance, and success scenarios
+   ```bash
+   python FAC/test_rules.py
+   python FAC/plot.py --refresh
+   ```
+![alt text](image.png)
 
 ## Example
 

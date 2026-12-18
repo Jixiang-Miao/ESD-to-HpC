@@ -1,0 +1,6 @@
+Train ::= ⟨terminus:=10000⟩.{0, 0, 0, 0 | p_dot=v, v_dot=a+u, a_dot=0, u_dot=0 & p<terminus and (v>0 or a>=0), {p̅, v̅, a, u}}.0
+LeftSector ::= ⟨handover_point:=4000⟩.⟨endpoint:=5000⟩.p(p0).loop[1]⟨p0, handover_point⟩.0
+Replication 1 ::= !loop[1](p0, handover_point).([p0 < handover_point].v(v0).⟨a0:=f(p0, v0, endpoint)⟩.a̅⟨a0⟩.{0 | t_dot=1 & t<1.0, {}}.p(p0).loop[1]⟨p0, handover_point⟩.0 + [(¬p0 < handover_point)].handover̅⟨⟩.no().a̅⟨-1⟩.0)
+RightSector ::= handover().no̅⟨⟩.0
+Environment ::= {0 | t'_dot=1 & t'<120.0, {}}.u̅⟨0⟩.0
+System ::= (ν loop[1]) (ν t) (ν t') Train || LeftSector || Replication 1 || RightSector || Environment

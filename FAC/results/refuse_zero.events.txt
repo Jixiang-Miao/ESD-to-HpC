@@ -1,0 +1,1251 @@
+t=0 Discrete reduction: Applied [Assign-Expand] rule (terminus:=10000 via terminus')
+t=0 Discrete reduction: Applied [Assign-Expand] rule (handover_point:=4000 via handover_point')
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(terminus')(Communication message: 10000))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(terminus')(Communication message: 10000))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(handover_point')(Communication message: 4000))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(handover_point')(Communication message: 4000))
+t=0 Discrete reduction: Applied [Assign-Expand] rule (endpoint:=5000 via endpoint')
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(endpoint')(Communication message: 5000))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(endpoint')(Communication message: 5000))
+t=0 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=0)
+t=0 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 0,4000) - [Rep] rule)
+t=0 Discrete reduction: Applied [Pass] rule (Condition satisfied: 0 < 4000)
+t=0 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=0)
+t=0 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0')
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(a0')(Communication message: 1.0))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(a0')(Communication message: 1.0))
+t=0 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 1: t<1.0, {'t': '1.0'}
+t=1 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=1 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=0.5)
+t=1 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 0.5,4000) - [Rep] rule)
+t=1 Discrete reduction: Applied [Pass] rule (Condition satisfied: 0.5 < 4000)
+t=1 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=1.0)
+t=1 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'')
+t=1 Discrete reduction: Applied [Comm] rule (Communication channel(a0'')(Communication message: 1.0))
+t=1 Discrete reduction: Applied [Comm] rule (Communication channel(a0'')(Communication message: 1.0))
+t=1 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 2: t<1.0, {'t': '1.0'}
+t=2 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=2 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2.0)
+t=2 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2.0,4000) - [Rep] rule)
+t=2 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2.0 < 4000)
+t=2 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=2.0)
+t=2 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''')
+t=2 Discrete reduction: Applied [Comm] rule (Communication channel(a0''')(Communication message: 1.0))
+t=2 Discrete reduction: Applied [Comm] rule (Communication channel(a0''')(Communication message: 1.0))
+t=2 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 3: t<1.0, {'t': '1.0'}
+t=3 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=3 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=4.5)
+t=3 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 4.5,4000) - [Rep] rule)
+t=3 Discrete reduction: Applied [Pass] rule (Condition satisfied: 4.5 < 4000)
+t=3 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=3.0)
+t=3 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''')
+t=3 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''')(Communication message: 1.0))
+t=3 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''')(Communication message: 1.0))
+t=3 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 4: t<1.0, {'t': '1.0'}
+t=4 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=4 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=8.0)
+t=4 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 8.0,4000) - [Rep] rule)
+t=4 Discrete reduction: Applied [Pass] rule (Condition satisfied: 8.0 < 4000)
+t=4 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=4.0)
+t=4 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''')
+t=4 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''')(Communication message: 1.0))
+t=4 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''')(Communication message: 1.0))
+t=4 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 5: t<1.0, {'t': '1.0'}
+t=5 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=5 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=12.5)
+t=5 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 12.5,4000) - [Rep] rule)
+t=5 Discrete reduction: Applied [Pass] rule (Condition satisfied: 12.5 < 4000)
+t=5 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=5.0)
+t=5 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''')
+t=5 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''')(Communication message: 1.0))
+t=5 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''')(Communication message: 1.0))
+t=5 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 6: t<1.0, {'t': '1.0'}
+t=6 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=6 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=18.0)
+t=6 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 18.0,4000) - [Rep] rule)
+t=6 Discrete reduction: Applied [Pass] rule (Condition satisfied: 18.0 < 4000)
+t=6 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=6.0)
+t=6 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''')
+t=6 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''')(Communication message: 1.0))
+t=6 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''')(Communication message: 1.0))
+t=6 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 7: t<1.0, {'t': '1.0'}
+t=7 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=7 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=24.5)
+t=7 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 24.5,4000) - [Rep] rule)
+t=7 Discrete reduction: Applied [Pass] rule (Condition satisfied: 24.5 < 4000)
+t=7 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=7.0)
+t=7 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''')
+t=7 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''')(Communication message: 1.0))
+t=7 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''')(Communication message: 1.0))
+t=7 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 8: t<1.0, {'t': '1.0'}
+t=8 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=8 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=32.0)
+t=8 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 32.0,4000) - [Rep] rule)
+t=8 Discrete reduction: Applied [Pass] rule (Condition satisfied: 32.0 < 4000)
+t=8 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=8.0)
+t=8 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''')
+t=8 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''')(Communication message: 1.0))
+t=8 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''')(Communication message: 1.0))
+t=8 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 9: t<1.0, {'t': '1.0'}
+t=9 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=9 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=40.5)
+t=9 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 40.5,4000) - [Rep] rule)
+t=9 Discrete reduction: Applied [Pass] rule (Condition satisfied: 40.5 < 4000)
+t=9 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=9.0)
+t=9 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''')
+t=9 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''')(Communication message: 1.0))
+t=9 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''')(Communication message: 1.0))
+t=9 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 10: t<1.0, {'t': '1.0'}
+t=10 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=10 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=50.0)
+t=10 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 50.0,4000) - [Rep] rule)
+t=10 Discrete reduction: Applied [Pass] rule (Condition satisfied: 50.0 < 4000)
+t=10 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=10.0)
+t=10 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''')
+t=10 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''')(Communication message: 1.0))
+t=10 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''')(Communication message: 1.0))
+t=10 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 11: t<1.0, {'t': '1.0'}
+t=11 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=11 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=60.5)
+t=11 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 60.5,4000) - [Rep] rule)
+t=11 Discrete reduction: Applied [Pass] rule (Condition satisfied: 60.5 < 4000)
+t=11 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=11.0)
+t=11 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''')
+t=11 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''')(Communication message: 1.0))
+t=11 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''')(Communication message: 1.0))
+t=11 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 12: t<1.0, {'t': '1.0'}
+t=12 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=12 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=72.0)
+t=12 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 72.0,4000) - [Rep] rule)
+t=12 Discrete reduction: Applied [Pass] rule (Condition satisfied: 72.0 < 4000)
+t=12 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=12.0)
+t=12 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''')
+t=12 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''')(Communication message: 1.0))
+t=12 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''')(Communication message: 1.0))
+t=12 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 13: t<1.0, {'t': '1.0'}
+t=13 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=13 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=84.5)
+t=13 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 84.5,4000) - [Rep] rule)
+t=13 Discrete reduction: Applied [Pass] rule (Condition satisfied: 84.5 < 4000)
+t=13 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=13.0)
+t=13 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''')
+t=13 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''')(Communication message: 1.0))
+t=13 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''')(Communication message: 1.0))
+t=13 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 14: t<1.0, {'t': '1.0'}
+t=14 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=14 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=98.0)
+t=14 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 98.0,4000) - [Rep] rule)
+t=14 Discrete reduction: Applied [Pass] rule (Condition satisfied: 98.0 < 4000)
+t=14 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=14.0)
+t=14 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''')
+t=14 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''')(Communication message: 1.0))
+t=14 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''')(Communication message: 1.0))
+t=14 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 15: t<1.0, {'t': '1.0'}
+t=15 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=15 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=112.5)
+t=15 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 112.5,4000) - [Rep] rule)
+t=15 Discrete reduction: Applied [Pass] rule (Condition satisfied: 112.5 < 4000)
+t=15 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=15.0)
+t=15 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''')
+t=15 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''')(Communication message: 1.0))
+t=15 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''')(Communication message: 1.0))
+t=15 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 16: t<1.0, {'t': '1.0'}
+t=16 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=16 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=128.0)
+t=16 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 128.0,4000) - [Rep] rule)
+t=16 Discrete reduction: Applied [Pass] rule (Condition satisfied: 128.0 < 4000)
+t=16 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=16.0)
+t=16 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''')
+t=16 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''')(Communication message: 1.0))
+t=16 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''')(Communication message: 1.0))
+t=16 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 17: t<1.0, {'t': '1.0'}
+t=17 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=17 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=144.5)
+t=17 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 144.5,4000) - [Rep] rule)
+t=17 Discrete reduction: Applied [Pass] rule (Condition satisfied: 144.5 < 4000)
+t=17 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=17.0)
+t=17 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''')
+t=17 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''')(Communication message: 1.0))
+t=17 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''')(Communication message: 1.0))
+t=17 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 18: t<1.0, {'t': '1.0'}
+t=18 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=18 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=162.0)
+t=18 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 162.0,4000) - [Rep] rule)
+t=18 Discrete reduction: Applied [Pass] rule (Condition satisfied: 162.0 < 4000)
+t=18 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=18.0)
+t=18 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''')
+t=18 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''')(Communication message: 1.0))
+t=18 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''')(Communication message: 1.0))
+t=18 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 19: t<1.0, {'t': '1.0'}
+t=19 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=19 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=180.5)
+t=19 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 180.5,4000) - [Rep] rule)
+t=19 Discrete reduction: Applied [Pass] rule (Condition satisfied: 180.5 < 4000)
+t=19 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=19.0)
+t=19 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''')
+t=19 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''')(Communication message: 1.0))
+t=19 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''')(Communication message: 1.0))
+t=19 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 20: t<1.0, {'t': '1.0'}
+t=20 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=20 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=200.0)
+t=20 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 200.0,4000) - [Rep] rule)
+t=20 Discrete reduction: Applied [Pass] rule (Condition satisfied: 200.0 < 4000)
+t=20 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=20.0)
+t=20 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''')
+t=20 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''')(Communication message: 1.0))
+t=20 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''')(Communication message: 1.0))
+t=20 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 21: t<1.0, {'t': '1.0'}
+t=21 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=21 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=220.5)
+t=21 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 220.5,4000) - [Rep] rule)
+t=21 Discrete reduction: Applied [Pass] rule (Condition satisfied: 220.5 < 4000)
+t=21 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=21.0)
+t=21 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''')
+t=21 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''')(Communication message: 1.0))
+t=21 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''')(Communication message: 1.0))
+t=21 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 22: t<1.0, {'t': '1.0'}
+t=22 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=22 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=242.0)
+t=22 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 242.0,4000) - [Rep] rule)
+t=22 Discrete reduction: Applied [Pass] rule (Condition satisfied: 242.0 < 4000)
+t=22 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=22.0)
+t=22 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''')
+t=22 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''')(Communication message: 1.0))
+t=22 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''')(Communication message: 1.0))
+t=22 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 23: t<1.0, {'t': '1.0'}
+t=23 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=23 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=264.5)
+t=23 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 264.5,4000) - [Rep] rule)
+t=23 Discrete reduction: Applied [Pass] rule (Condition satisfied: 264.5 < 4000)
+t=23 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=23.0)
+t=23 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''')
+t=23 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''')(Communication message: 1.0))
+t=23 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''')(Communication message: 1.0))
+t=23 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 24: t<1.0, {'t': '1.0'}
+t=24 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=24 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=288.0)
+t=24 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 288.0,4000) - [Rep] rule)
+t=24 Discrete reduction: Applied [Pass] rule (Condition satisfied: 288.0 < 4000)
+t=24 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=24.0)
+t=24 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''')
+t=24 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''')(Communication message: 1.0))
+t=24 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''')(Communication message: 1.0))
+t=24 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 25: t<1.0, {'t': '1.0'}
+t=25 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=25 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=312.5)
+t=25 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 312.5,4000) - [Rep] rule)
+t=25 Discrete reduction: Applied [Pass] rule (Condition satisfied: 312.5 < 4000)
+t=25 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=25.0)
+t=25 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''')
+t=25 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''')(Communication message: 1.0))
+t=25 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''')(Communication message: 1.0))
+t=25 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 26: t<1.0, {'t': '1.0'}
+t=26 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=26 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=338.0)
+t=26 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 338.0,4000) - [Rep] rule)
+t=26 Discrete reduction: Applied [Pass] rule (Condition satisfied: 338.0 < 4000)
+t=26 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=26.0)
+t=26 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''')
+t=26 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''')(Communication message: 1.0))
+t=26 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''')(Communication message: 1.0))
+t=26 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 27: t<1.0, {'t': '1.0'}
+t=27 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=27 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=364.5)
+t=27 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 364.5,4000) - [Rep] rule)
+t=27 Discrete reduction: Applied [Pass] rule (Condition satisfied: 364.5 < 4000)
+t=27 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=27.0)
+t=27 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''')
+t=27 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''')(Communication message: 1.0))
+t=27 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''')(Communication message: 1.0))
+t=27 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 28: t<1.0, {'t': '1.0'}
+t=28 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=28 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=392.0)
+t=28 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 392.0,4000) - [Rep] rule)
+t=28 Discrete reduction: Applied [Pass] rule (Condition satisfied: 392.0 < 4000)
+t=28 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=28.0)
+t=28 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''')
+t=28 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=28 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=28 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 29: t<1.0, {'t': '1.0'}
+t=29 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=29 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=420.5)
+t=29 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 420.5,4000) - [Rep] rule)
+t=29 Discrete reduction: Applied [Pass] rule (Condition satisfied: 420.5 < 4000)
+t=29 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=29.0)
+t=29 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''')
+t=29 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=29 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=29 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 30: t<1.0, {'t': '1.0'}
+t=30 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=30 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=450.0)
+t=30 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 450.0,4000) - [Rep] rule)
+t=30 Discrete reduction: Applied [Pass] rule (Condition satisfied: 450.0 < 4000)
+t=30 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=30.0)
+t=30 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''')
+t=30 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=30 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=30 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 31: t<1.0, {'t': '1.0'}
+t=31 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=31 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=480.5)
+t=31 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 480.5,4000) - [Rep] rule)
+t=31 Discrete reduction: Applied [Pass] rule (Condition satisfied: 480.5 < 4000)
+t=31 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=31.0)
+t=31 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''')
+t=31 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=31 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=31 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 32: t<1.0, {'t': '1.0'}
+t=32 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=32 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=512.0)
+t=32 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 512.0,4000) - [Rep] rule)
+t=32 Discrete reduction: Applied [Pass] rule (Condition satisfied: 512.0 < 4000)
+t=32 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=32.0)
+t=32 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''')
+t=32 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=32 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=32 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 33: t<1.0, {'t': '1.0'}
+t=33 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=33 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=544.5)
+t=33 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 544.5,4000) - [Rep] rule)
+t=33 Discrete reduction: Applied [Pass] rule (Condition satisfied: 544.5 < 4000)
+t=33 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=33.0)
+t=33 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''')
+t=33 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=33 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=33 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 34: t<1.0, {'t': '1.0'}
+t=34 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=34 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=578.0)
+t=34 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 578.0,4000) - [Rep] rule)
+t=34 Discrete reduction: Applied [Pass] rule (Condition satisfied: 578.0 < 4000)
+t=34 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=34.0)
+t=34 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''')
+t=34 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=34 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=34 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 35: t<1.0, {'t': '1.0'}
+t=35 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=35 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=612.5)
+t=35 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 612.5,4000) - [Rep] rule)
+t=35 Discrete reduction: Applied [Pass] rule (Condition satisfied: 612.5 < 4000)
+t=35 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=35.0)
+t=35 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''')
+t=35 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=35 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=35 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 36: t<1.0, {'t': '1.0'}
+t=36 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=36 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=648.0)
+t=36 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 648.0,4000) - [Rep] rule)
+t=36 Discrete reduction: Applied [Pass] rule (Condition satisfied: 648.0 < 4000)
+t=36 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=36.0)
+t=36 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''')
+t=36 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=36 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=36 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 37: t<1.0, {'t': '1.0'}
+t=37 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=37 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=684.5)
+t=37 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 684.5,4000) - [Rep] rule)
+t=37 Discrete reduction: Applied [Pass] rule (Condition satisfied: 684.5 < 4000)
+t=37 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=37.0)
+t=37 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''')
+t=37 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=37 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=37 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 38: t<1.0, {'t': '1.0'}
+t=38 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=38 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=722.0)
+t=38 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 722.0,4000) - [Rep] rule)
+t=38 Discrete reduction: Applied [Pass] rule (Condition satisfied: 722.0 < 4000)
+t=38 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=38.0)
+t=38 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''')
+t=38 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=38 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=38 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 39: t<1.0, {'t': '1.0'}
+t=39 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=39 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=760.5)
+t=39 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 760.5,4000) - [Rep] rule)
+t=39 Discrete reduction: Applied [Pass] rule (Condition satisfied: 760.5 < 4000)
+t=39 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=39.0)
+t=39 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''')
+t=39 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=39 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''')(Communication message: 1.0))
+t=39 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 1.0) - [Actuate] rule)
+Boundary [Stop] at 40: t<1.0, {'t': '1.0'}
+t=40 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=40 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=800.0)
+t=40 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 800.0,4000) - [Rep] rule)
+t=40 Discrete reduction: Applied [Pass] rule (Condition satisfied: 800.0 < 4000)
+t=40 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=40 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''')
+t=40 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=40 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=40 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 41: t<1.0, {'t': '1.0'}
+t=41 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=41 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=840.0)
+t=41 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 840.0,4000) - [Rep] rule)
+t=41 Discrete reduction: Applied [Pass] rule (Condition satisfied: 840.0 < 4000)
+t=41 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=41 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''')
+t=41 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=41 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=41 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 42: t<1.0, {'t': '1.0'}
+t=42 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=42 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=880.0)
+t=42 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 880.0,4000) - [Rep] rule)
+t=42 Discrete reduction: Applied [Pass] rule (Condition satisfied: 880.0 < 4000)
+t=42 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=42 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''')
+t=42 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=42 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=42 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 43: t<1.0, {'t': '1.0'}
+t=43 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=43 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=920.0)
+t=43 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 920.0,4000) - [Rep] rule)
+t=43 Discrete reduction: Applied [Pass] rule (Condition satisfied: 920.0 < 4000)
+t=43 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=43 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''')
+t=43 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=43 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=43 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 44: t<1.0, {'t': '1.0'}
+t=44 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=44 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=960.0)
+t=44 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 960.0,4000) - [Rep] rule)
+t=44 Discrete reduction: Applied [Pass] rule (Condition satisfied: 960.0 < 4000)
+t=44 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=44 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''')
+t=44 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=44 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=44 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 45: t<1.0, {'t': '1.0'}
+t=45 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=45 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1000.0)
+t=45 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1000.0,4000) - [Rep] rule)
+t=45 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1000.0 < 4000)
+t=45 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=45 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''')
+t=45 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=45 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=45 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 46: t<1.0, {'t': '1.0'}
+t=46 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=46 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1040.0)
+t=46 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1040.0,4000) - [Rep] rule)
+t=46 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1040.0 < 4000)
+t=46 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=46 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''')
+t=46 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=46 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=46 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 47: t<1.0, {'t': '1.0'}
+t=47 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=47 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1080.0)
+t=47 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1080.0,4000) - [Rep] rule)
+t=47 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1080.0 < 4000)
+t=47 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=47 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''')
+t=47 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=47 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=47 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 48: t<1.0, {'t': '1.0'}
+t=48 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=48 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1120.0)
+t=48 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1120.0,4000) - [Rep] rule)
+t=48 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1120.0 < 4000)
+t=48 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=48 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''')
+t=48 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=48 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=48 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 49: t<1.0, {'t': '1.0'}
+t=49 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=49 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1160.0)
+t=49 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1160.0,4000) - [Rep] rule)
+t=49 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1160.0 < 4000)
+t=49 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=49 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''')
+t=49 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=49 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=49 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 50: t<1.0, {'t': '1.0'}
+t=50 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=50 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1200.0)
+t=50 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1200.0,4000) - [Rep] rule)
+t=50 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1200.0 < 4000)
+t=50 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=50 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=50 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=50 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=50 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 51: t<1.0, {'t': '1.0'}
+t=51 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=51 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1240.0)
+t=51 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1240.0,4000) - [Rep] rule)
+t=51 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1240.0 < 4000)
+t=51 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=51 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=51 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=51 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=51 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 52: t<1.0, {'t': '1.0'}
+t=52 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=52 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1280.0)
+t=52 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1280.0,4000) - [Rep] rule)
+t=52 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1280.0 < 4000)
+t=52 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=52 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=52 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=52 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=52 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 53: t<1.0, {'t': '1.0'}
+t=53 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=53 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1320.0)
+t=53 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1320.0,4000) - [Rep] rule)
+t=53 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1320.0 < 4000)
+t=53 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=53 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=53 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=53 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=53 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 54: t<1.0, {'t': '1.0'}
+t=54 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=54 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1360.0)
+t=54 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1360.0,4000) - [Rep] rule)
+t=54 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1360.0 < 4000)
+t=54 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=54 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=54 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=54 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=54 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 55: t<1.0, {'t': '1.0'}
+t=55 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=55 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1400.0)
+t=55 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1400.0,4000) - [Rep] rule)
+t=55 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1400.0 < 4000)
+t=55 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=55 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=55 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=55 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=55 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 56: t<1.0, {'t': '1.0'}
+t=56 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=56 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1440.0)
+t=56 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1440.0,4000) - [Rep] rule)
+t=56 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1440.0 < 4000)
+t=56 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=56 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=56 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=56 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=56 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 57: t<1.0, {'t': '1.0'}
+t=57 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=57 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1480.0)
+t=57 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1480.0,4000) - [Rep] rule)
+t=57 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1480.0 < 4000)
+t=57 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=57 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=57 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=57 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=57 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 58: t<1.0, {'t': '1.0'}
+t=58 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=58 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1520.0)
+t=58 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1520.0,4000) - [Rep] rule)
+t=58 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1520.0 < 4000)
+t=58 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=58 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=58 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=58 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=58 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 59: t<1.0, {'t': '1.0'}
+t=59 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=59 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1560.0)
+t=59 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1560.0,4000) - [Rep] rule)
+t=59 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1560.0 < 4000)
+t=59 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=59 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=59 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=59 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=59 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 60: t<1.0, {'t': '1.0'}
+t=60 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=60 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1600.0)
+t=60 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1600.0,4000) - [Rep] rule)
+t=60 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1600.0 < 4000)
+t=60 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=60 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=60 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=60 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=60 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 61: t<1.0, {'t': '1.0'}
+t=61 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=61 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1640.0)
+t=61 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1640.0,4000) - [Rep] rule)
+t=61 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1640.0 < 4000)
+t=61 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=61 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=61 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=61 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=61 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 62: t<1.0, {'t': '1.0'}
+t=62 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=62 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1680.0)
+t=62 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1680.0,4000) - [Rep] rule)
+t=62 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1680.0 < 4000)
+t=62 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=62 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=62 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=62 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=62 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 63: t<1.0, {'t': '1.0'}
+t=63 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=63 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1720.0)
+t=63 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1720.0,4000) - [Rep] rule)
+t=63 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1720.0 < 4000)
+t=63 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=63 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=63 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=63 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=63 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 64: t<1.0, {'t': '1.0'}
+t=64 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=64 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1760.0)
+t=64 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1760.0,4000) - [Rep] rule)
+t=64 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1760.0 < 4000)
+t=64 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=64 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=64 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=64 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=64 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 65: t<1.0, {'t': '1.0'}
+t=65 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=65 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1800.0)
+t=65 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1800.0,4000) - [Rep] rule)
+t=65 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1800.0 < 4000)
+t=65 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=65 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=65 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=65 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=65 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 66: t<1.0, {'t': '1.0'}
+t=66 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=66 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1840.0)
+t=66 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1840.0,4000) - [Rep] rule)
+t=66 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1840.0 < 4000)
+t=66 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=66 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=66 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=66 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=66 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 67: t<1.0, {'t': '1.0'}
+t=67 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=67 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1880.0)
+t=67 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1880.0,4000) - [Rep] rule)
+t=67 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1880.0 < 4000)
+t=67 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=67 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=67 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=67 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=67 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 68: t<1.0, {'t': '1.0'}
+t=68 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=68 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1920.0)
+t=68 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1920.0,4000) - [Rep] rule)
+t=68 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1920.0 < 4000)
+t=68 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=68 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=68 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=68 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=68 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 69: t<1.0, {'t': '1.0'}
+t=69 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=69 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=1960.0)
+t=69 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 1960.0,4000) - [Rep] rule)
+t=69 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1960.0 < 4000)
+t=69 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=69 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=69 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=69 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=69 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 70: t<1.0, {'t': '1.0'}
+t=70 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=70 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2000.0)
+t=70 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2000.0,4000) - [Rep] rule)
+t=70 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2000.0 < 4000)
+t=70 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=70 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=70 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=70 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=70 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 71: t<1.0, {'t': '1.0'}
+t=71 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=71 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2040.0)
+t=71 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2040.0,4000) - [Rep] rule)
+t=71 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2040.0 < 4000)
+t=71 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=71 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=71 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=71 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=71 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 72: t<1.0, {'t': '1.0'}
+t=72 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=72 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2080.0)
+t=72 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2080.0,4000) - [Rep] rule)
+t=72 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2080.0 < 4000)
+t=72 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=72 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=72 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=72 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=72 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 73: t<1.0, {'t': '1.0'}
+t=73 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=73 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2120.0)
+t=73 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2120.0,4000) - [Rep] rule)
+t=73 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2120.0 < 4000)
+t=73 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=73 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=73 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=73 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=73 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 74: t<1.0, {'t': '1.0'}
+t=74 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=74 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2160.0)
+t=74 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2160.0,4000) - [Rep] rule)
+t=74 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2160.0 < 4000)
+t=74 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=74 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=74 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=74 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=74 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 75: t<1.0, {'t': '1.0'}
+t=75 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=75 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2200.0)
+t=75 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2200.0,4000) - [Rep] rule)
+t=75 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2200.0 < 4000)
+t=75 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=75 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=75 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=75 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=75 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 76: t<1.0, {'t': '1.0'}
+t=76 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=76 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2240.0)
+t=76 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2240.0,4000) - [Rep] rule)
+t=76 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2240.0 < 4000)
+t=76 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=76 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=76 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=76 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=76 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 77: t<1.0, {'t': '1.0'}
+t=77 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=77 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2280.0)
+t=77 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2280.0,4000) - [Rep] rule)
+t=77 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2280.0 < 4000)
+t=77 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=77 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=77 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=77 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=77 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 78: t<1.0, {'t': '1.0'}
+t=78 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=78 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2320.0)
+t=78 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2320.0,4000) - [Rep] rule)
+t=78 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2320.0 < 4000)
+t=78 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=78 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=78 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=78 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=78 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 79: t<1.0, {'t': '1.0'}
+t=79 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=79 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2360.0)
+t=79 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2360.0,4000) - [Rep] rule)
+t=79 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2360.0 < 4000)
+t=79 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=79 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=79 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=79 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=79 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 80: t<1.0, {'t': '1.0'}
+t=80 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=80 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2400.0)
+t=80 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2400.0,4000) - [Rep] rule)
+t=80 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2400.0 < 4000)
+t=80 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=80 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=80 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=80 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=80 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 81: t<1.0, {'t': '1.0'}
+t=81 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=81 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2440.0)
+t=81 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2440.0,4000) - [Rep] rule)
+t=81 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2440.0 < 4000)
+t=81 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=81 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=81 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=81 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=81 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 82: t<1.0, {'t': '1.0'}
+t=82 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=82 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2480.0)
+t=82 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2480.0,4000) - [Rep] rule)
+t=82 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2480.0 < 4000)
+t=82 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=82 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=82 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=82 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=82 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 83: t<1.0, {'t': '1.0'}
+t=83 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=83 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2520.0)
+t=83 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2520.0,4000) - [Rep] rule)
+t=83 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2520.0 < 4000)
+t=83 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=83 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=83 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=83 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=83 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 84: t<1.0, {'t': '1.0'}
+t=84 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=84 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2560.0)
+t=84 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2560.0,4000) - [Rep] rule)
+t=84 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2560.0 < 4000)
+t=84 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=84 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=84 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=84 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=84 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 85: t<1.0, {'t': '1.0'}
+t=85 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=85 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2600.0)
+t=85 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2600.0,4000) - [Rep] rule)
+t=85 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2600.0 < 4000)
+t=85 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=85 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=85 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=85 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=85 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 86: t<1.0, {'t': '1.0'}
+t=86 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=86 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2640.0)
+t=86 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2640.0,4000) - [Rep] rule)
+t=86 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2640.0 < 4000)
+t=86 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=86 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=86 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=86 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=86 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 87: t<1.0, {'t': '1.0'}
+t=87 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=87 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2680.0)
+t=87 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2680.0,4000) - [Rep] rule)
+t=87 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2680.0 < 4000)
+t=87 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=87 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=87 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=87 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=87 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 88: t<1.0, {'t': '1.0'}
+t=88 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=88 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2720.0)
+t=88 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2720.0,4000) - [Rep] rule)
+t=88 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2720.0 < 4000)
+t=88 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=88 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=88 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=88 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=88 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 89: t<1.0, {'t': '1.0'}
+t=89 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=89 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2760.0)
+t=89 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2760.0,4000) - [Rep] rule)
+t=89 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2760.0 < 4000)
+t=89 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=89 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=89 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=89 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=89 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 90: t<1.0, {'t': '1.0'}
+t=90 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=90 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2800.0)
+t=90 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2800.0,4000) - [Rep] rule)
+t=90 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2800.0 < 4000)
+t=90 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=90 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=90 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=90 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=90 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 91: t<1.0, {'t': '1.0'}
+t=91 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=91 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2840.0)
+t=91 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2840.0,4000) - [Rep] rule)
+t=91 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2840.0 < 4000)
+t=91 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=91 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=91 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=91 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=91 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 92: t<1.0, {'t': '1.0'}
+t=92 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=92 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2880.0)
+t=92 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2880.0,4000) - [Rep] rule)
+t=92 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2880.0 < 4000)
+t=92 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=92 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=92 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=92 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=92 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 93: t<1.0, {'t': '1.0'}
+t=93 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=93 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2920.0)
+t=93 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2920.0,4000) - [Rep] rule)
+t=93 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2920.0 < 4000)
+t=93 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=93 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=93 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=93 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=93 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 94: t<1.0, {'t': '1.0'}
+t=94 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=94 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=2960.0)
+t=94 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 2960.0,4000) - [Rep] rule)
+t=94 Discrete reduction: Applied [Pass] rule (Condition satisfied: 2960.0 < 4000)
+t=94 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=94 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=94 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=94 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=94 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 95: t<1.0, {'t': '1.0'}
+t=95 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=95 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3000.0)
+t=95 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3000.0,4000) - [Rep] rule)
+t=95 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3000.0 < 4000)
+t=95 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=95 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=95 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=95 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=95 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 96: t<1.0, {'t': '1.0'}
+t=96 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=96 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3040.0)
+t=96 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3040.0,4000) - [Rep] rule)
+t=96 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3040.0 < 4000)
+t=96 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=96 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=96 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=96 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=96 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 97: t<1.0, {'t': '1.0'}
+t=97 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=97 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3080.0)
+t=97 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3080.0,4000) - [Rep] rule)
+t=97 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3080.0 < 4000)
+t=97 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=97 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=97 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=97 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=97 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 98: t<1.0, {'t': '1.0'}
+t=98 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=98 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3120.0)
+t=98 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3120.0,4000) - [Rep] rule)
+t=98 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3120.0 < 4000)
+t=98 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=98 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=98 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=98 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=98 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 99: t<1.0, {'t': '1.0'}
+t=99 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=99 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3160.0)
+t=99 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3160.0,4000) - [Rep] rule)
+t=99 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3160.0 < 4000)
+t=99 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=99 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=99 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=99 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=99 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 100: t<1.0, {'t': '1.0'}
+t=100 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=100 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3200.0)
+t=100 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3200.0,4000) - [Rep] rule)
+t=100 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3200.0 < 4000)
+t=100 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=100 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=100 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=100 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=100 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 101: t<1.0, {'t': '1.0'}
+t=101 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=101 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3240.0)
+t=101 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3240.0,4000) - [Rep] rule)
+t=101 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3240.0 < 4000)
+t=101 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=101 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=101 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=101 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=101 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 102: t<1.0, {'t': '1.0'}
+t=102 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=102 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3280.0)
+t=102 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3280.0,4000) - [Rep] rule)
+t=102 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3280.0 < 4000)
+t=102 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=102 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=102 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=102 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=102 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 103: t<1.0, {'t': '1.0'}
+t=103 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=103 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3320.0)
+t=103 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3320.0,4000) - [Rep] rule)
+t=103 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3320.0 < 4000)
+t=103 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=103 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=103 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=103 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=103 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 104: t<1.0, {'t': '1.0'}
+t=104 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=104 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3360.0)
+t=104 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3360.0,4000) - [Rep] rule)
+t=104 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3360.0 < 4000)
+t=104 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=104 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=104 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=104 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=104 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 105: t<1.0, {'t': '1.0'}
+t=105 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=105 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3400.0)
+t=105 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3400.0,4000) - [Rep] rule)
+t=105 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3400.0 < 4000)
+t=105 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=105 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=105 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=105 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=105 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 106: t<1.0, {'t': '1.0'}
+t=106 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=106 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3440.0)
+t=106 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3440.0,4000) - [Rep] rule)
+t=106 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3440.0 < 4000)
+t=106 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=106 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=106 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=106 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=106 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 107: t<1.0, {'t': '1.0'}
+t=107 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=107 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3480.0)
+t=107 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3480.0,4000) - [Rep] rule)
+t=107 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3480.0 < 4000)
+t=107 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=107 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=107 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=107 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=107 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 108: t<1.0, {'t': '1.0'}
+t=108 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=108 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3520.0)
+t=108 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3520.0,4000) - [Rep] rule)
+t=108 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3520.0 < 4000)
+t=108 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=108 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=108 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=108 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=108 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 109: t<1.0, {'t': '1.0'}
+t=109 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=109 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3560.0)
+t=109 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3560.0,4000) - [Rep] rule)
+t=109 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3560.0 < 4000)
+t=109 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=109 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=109 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=109 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=109 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 110: t<1.0, {'t': '1.0'}
+t=110 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=110 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3600.0)
+t=110 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3600.0,4000) - [Rep] rule)
+t=110 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3600.0 < 4000)
+t=110 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=110 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=110 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=110 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=110 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 111: t<1.0, {'t': '1.0'}
+t=111 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=111 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3640.0)
+t=111 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3640.0,4000) - [Rep] rule)
+t=111 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3640.0 < 4000)
+t=111 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=111 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=111 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=111 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=111 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 112: t<1.0, {'t': '1.0'}
+t=112 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=112 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3680.0)
+t=112 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3680.0,4000) - [Rep] rule)
+t=112 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3680.0 < 4000)
+t=112 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=112 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=112 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=112 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=112 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 113: t<1.0, {'t': '1.0'}
+t=113 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=113 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3720.0)
+t=113 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3720.0,4000) - [Rep] rule)
+t=113 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3720.0 < 4000)
+t=113 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=113 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=113 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=113 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=113 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 114: t<1.0, {'t': '1.0'}
+t=114 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=114 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3760.0)
+t=114 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3760.0,4000) - [Rep] rule)
+t=114 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3760.0 < 4000)
+t=114 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=114 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=114 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=114 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=114 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 115: t<1.0, {'t': '1.0'}
+t=115 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=115 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3800.0)
+t=115 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3800.0,4000) - [Rep] rule)
+t=115 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3800.0 < 4000)
+t=115 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=115 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=115 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=115 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=115 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 116: t<1.0, {'t': '1.0'}
+t=116 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=116 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3840.0)
+t=116 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3840.0,4000) - [Rep] rule)
+t=116 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3840.0 < 4000)
+t=116 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=116 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=116 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=116 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=116 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 117: t<1.0, {'t': '1.0'}
+t=117 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=117 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3880.0)
+t=117 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3880.0,4000) - [Rep] rule)
+t=117 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3880.0 < 4000)
+t=117 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=117 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=117 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=117 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=117 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 118: t<1.0, {'t': '1.0'}
+t=118 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=118 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3920.0)
+t=118 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3920.0,4000) - [Rep] rule)
+t=118 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3920.0 < 4000)
+t=118 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=118 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=118 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=118 Discrete reduction: Applied [Comm] rule (Communication channel(a0''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=118 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 119: t<1.0, {'t': '1.0'}
+t=119 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=119 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=3960.0)
+t=119 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 3960.0,4000) - [Rep] rule)
+t=119 Discrete reduction: Applied [Pass] rule (Condition satisfied: 3960.0 < 4000)
+t=119 Discrete reduction: Applied [Sense] rule (Sense channel matched (v) value=40.0)
+t=119 Discrete reduction: Applied [Assign-Expand] rule (a0:=f(p0, v0, endpoint) via a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')
+t=119 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=119 Discrete reduction: Applied [Comm] rule (Communication channel(a0'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''')(Communication message: 0.0))
+t=119 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: 0.0) - [Actuate] rule)
+Boundary [Stop] at 120: t<1.0, {'t': '1.0'}
+Boundary [Stop] at 120: t'<120.0, {"t'": '120.0'}
+t=120 Flow: Continuous evolution: minimum advance 1.000000 seconds
+t=120 Discrete reduction: Applied [Sense] rule (Sense channel matched (p) value=4000.0)
+t=120 Discrete reduction: Applied [Actuate] rule (Communication channel (u) (communication message: 0) - [Actuate] rule)
+t=120 Discrete reduction: Applied [Rep] rule (Communication channel (loop[1]) (message: 4000.0,4000) - [Rep] rule)
+t=120 Discrete reduction: Applied [Pass] rule (Condition satisfied: (¬4000.0 < 4000))
+t=120 Discrete reduction: Applied [Comm] rule (Communication channel(handover̅)(Communication message: ))
+t=120 Discrete reduction: Applied [Comm] rule (Communication channel(no̅)(Communication message: ))
+t=120 Discrete reduction: Applied [Actuate] rule (Communication channel (a) (communication message: -1) - [Actuate] rule)
+t=121.25 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=122.5 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=123.75 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=125 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=126.25 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=127.5 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=128.75 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=130 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=131.25 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=132.5 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=133.75 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=135 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=136.25 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=137.5 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=138.75 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=140 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=141.25 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=142.5 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=143.75 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=145 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=146.25 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=147.5 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=148.75 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=150 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=151.25 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=152.5 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=153.75 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=155 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=156.25 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=157.5 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=158.75 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=160 Flow: Continuous evolution: minimum advance 1.250000 seconds
+t=160 Discrete reduction: Applied [Stop] rule (Boundary condition violated: p<terminus and (v>0 or a>=0), substitution={"p'": 4800.0, "v'": 0.0, "a'": -1.0, "u'": 0.0})
+=== Quiescent: 1129 steps, total time 160 seconds ===

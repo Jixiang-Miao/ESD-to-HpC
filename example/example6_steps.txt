@@ -1,12 +1,12 @@
 # Step log
 
-=== STEP 1 time: 0.000000 ===
+=== STEP 0 time: 0.000000 ===
   [0] C: {0 | t_dot=1 & t<1.0, {}}.0
 Process counts: M=0, C=1, R=0, Other=0
 ================================
 
 
-=== STEP 1 time: 1.011100 ===
+=== STEP 1 time: 1.000000 ===
   [0] M: 0
 Process counts: M=1, C=0, R=0, Other=0
 ================================

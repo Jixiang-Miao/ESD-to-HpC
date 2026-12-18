@@ -1,5 +1,4 @@
 # HpC simulation event log
-=== Starting HPC continuous process simulation ===
 Collected named definition[0]: Alice
 Collected named definition[1]: Bob
 Collected named definition[2]: Charlie
@@ -7,79 +6,55 @@ Collected named definition[3]: David
 Collected named definition[4]: System
 Protecting Sum process during canonical form conversion
 Protecting Sum process during canonical form conversion
-
---- Step 1 ---
+Check process termination: (Bob Request̅⟨⟩.Bob Response().(Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().0) + Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().Bob Request̅⟨⟩.Bob Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().Bob Request̅⟨⟩.Bob Response().0) || Bob Request().Bob Response̅⟨⟩.0 || Charlie Request().Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=(Bob Request̅⟨⟩.Bob Response().(Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().0) + Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().Bob Request̅⟨⟩.Bob Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().Bob Request̅⟨⟩.Bob Response().0) || Bob Request().Bob Response̅⟨⟩.0 || Charlie Request().Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=(Bob Request̅⟨⟩.Bob Response().(Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().0) + Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().Bob Request̅⟨⟩.Bob Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().Bob Request̅⟨⟩.Bob Response().0) || Bob Request().Bob Response̅⟨⟩.0 || Charlie Request().Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=(Bob Request̅⟨⟩.Bob Response().(Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().0) + Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().Bob Request̅⟨⟩.Bob Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().Bob Request̅⟨⟩.Bob Response().0) || Bob Request().Bob Response̅⟨⟩.0 || Charlie Request().Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=None
-input process: 3,[(1, <hpc.PrefixProcess object at 0x000001AEFEDD9BA0>, <hpc.PrefixProcess object at 0x000001AEFEDD9BA0>, False, -1), (2, <hpc.PrefixProcess object at 0x000001AEFEDD80D0>, <hpc.PrefixProcess object at 0x000001AEFEDD80D0>, False, -1), (3, <hpc.PrefixProcess object at 0x000001AEFEDD8C70>, <hpc.PrefixProcess object at 0x000001AEFEDD8C70>, False, -1)]，output process: 3,[(0, <hpc.Sum object at 0x000001AEFEDD0D00>, <hpc.PrefixProcess object at 0x000001AEFEDD8430>, True, 0), (0, <hpc.Sum object at 0x000001AEFEDD0D00>, <hpc.PrefixProcess object at 0x000001AEFEDD9D50>, True, 1), (0, <hpc.Sum object at 0x000001AEFEDD0D00>, <hpc.PrefixProcess object at 0x000001AEFEDDA500>, True, 2)]
-output variable list: []
-output expression evaluation result: valid=True, values=[]
+input process: 3,[(1, <hpc.PrefixProcess object at 0x0000025AA7E54F80>, <hpc.PrefixProcess object at 0x0000025AA7E54F80>, False, -1), (2, <hpc.PrefixProcess object at 0x0000025AA7E55310>, <hpc.PrefixProcess object at 0x0000025AA7E55310>, False, -1), (3, <hpc.PrefixProcess object at 0x0000025AA7E55070>, <hpc.PrefixProcess object at 0x0000025AA7E55070>, False, -1)]，output process: 3,[(0, <hpc.Sum object at 0x0000025AA780EAE0>, <hpc.PrefixProcess object at 0x0000025AA7E55760>, True, 0), (0, <hpc.Sum object at 0x0000025AA780EAE0>, <hpc.PrefixProcess object at 0x0000025AA7E56780>, True, 1), (0, <hpc.Sum object at 0x0000025AA780EAE0>, <hpc.PrefixProcess object at 0x0000025AA7E54D10>, True, 2)]
 Protecting Sum process during canonical form conversion
 COMM consumption: out_idx=0 in_idx=1 channel=BobRequest values=[]
 Attempted to apply [Comm] rule: applied=True, new_proc=Bob Response().(Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().0) || Bob Response̅⟨⟩.0 || Charlie Request().Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=Communication channel(Bob Request̅)(Communication message: )
-Discrete reduction: Applied [Comm] rule (Communication channel(Bob Request̅)(Communication message: ))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(Bob Request̅)(Communication message: ))
 Check process termination: Bob Response().(Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().0) || Bob Response̅⟨⟩.0 || Charlie Request().Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0
-
---- Step 2 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=Bob Response().(Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().0) || Bob Response̅⟨⟩.0 || Charlie Request().Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=Bob Response().(Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().0) || Bob Response̅⟨⟩.0 || Charlie Request().Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=Bob Response().(Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().0) || Bob Response̅⟨⟩.0 || Charlie Request().Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=None
-input process: 3,[(0, <hpc.PrefixProcess object at 0x000001AEFED95A80>, <hpc.PrefixProcess object at 0x000001AEFED95A80>, False, -1), (2, <hpc.PrefixProcess object at 0x000001AEFED95F30>, <hpc.PrefixProcess object at 0x000001AEFED95F30>, False, -1), (3, <hpc.PrefixProcess object at 0x000001AEFED96CB0>, <hpc.PrefixProcess object at 0x000001AEFED96CB0>, False, -1)]，output process: 1,[(1, <hpc.PrefixProcess object at 0x000001AEFED96D40>, <hpc.PrefixProcess object at 0x000001AEFED96D40>, False, -1)]
-output variable list: []
-output expression evaluation result: valid=True, values=[]
+input process: 3,[(0, <hpc.PrefixProcess object at 0x0000025AA7E56390>, <hpc.PrefixProcess object at 0x0000025AA7E56390>, False, -1), (2, <hpc.PrefixProcess object at 0x0000025AA7E57C50>, <hpc.PrefixProcess object at 0x0000025AA7E57C50>, False, -1), (3, <hpc.PrefixProcess object at 0x0000025AA7E54C20>, <hpc.PrefixProcess object at 0x0000025AA7E54C20>, False, -1)]，output process: 1,[(1, <hpc.PrefixProcess object at 0x0000025AA7E54590>, <hpc.PrefixProcess object at 0x0000025AA7E54590>, False, -1)]
 Protecting Sum process during canonical form conversion
 COMM consumption: out_idx=1 in_idx=0 channel=BobResponse values=[]
 Attempted to apply [Comm] rule: applied=True, new_proc=(Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().0) || Charlie Request().Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=Communication channel(Bob Response̅)(Communication message: )
-Discrete reduction: Applied [Comm] rule (Communication channel(Bob Response̅)(Communication message: ))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(Bob Response̅)(Communication message: ))
 Check process termination: (Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().0) || Charlie Request().Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0
-
---- Step 3 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=(Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().0) || Charlie Request().Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=(Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().0) || Charlie Request().Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=(Charlie Request̅⟨⟩.Charlie Response().David Request̅⟨⟩.David Response().0 + David Request̅⟨⟩.David Response().Charlie Request̅⟨⟩.Charlie Response().0) || Charlie Request().Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=None
-input process: 2,[(1, <hpc.PrefixProcess object at 0x000001AEFEDF28C0>, <hpc.PrefixProcess object at 0x000001AEFEDF28C0>, False, -1), (2, <hpc.PrefixProcess object at 0x000001AEFEDF2110>, <hpc.PrefixProcess object at 0x000001AEFEDF2110>, False, -1)]，output process: 2,[(0, <hpc.Sum object at 0x000001AEFEDF3C70>, <hpc.PrefixProcess object at 0x000001AEFEDF3730>, True, 0), (0, <hpc.Sum object at 0x000001AEFEDF3C70>, <hpc.PrefixProcess object at 0x000001AEFEDF02E0>, True, 1)]
-output variable list: []
-output expression evaluation result: valid=True, values=[]
+input process: 2,[(1, <hpc.PrefixProcess object at 0x0000025AA7E57170>, <hpc.PrefixProcess object at 0x0000025AA7E57170>, False, -1), (2, <hpc.PrefixProcess object at 0x0000025AA7E547D0>, <hpc.PrefixProcess object at 0x0000025AA7E547D0>, False, -1)]，output process: 2,[(0, <hpc.Sum object at 0x0000025AA7E55A60>, <hpc.PrefixProcess object at 0x0000025AA7E56270>, True, 0), (0, <hpc.Sum object at 0x0000025AA7E55A60>, <hpc.PrefixProcess object at 0x0000025AA7E555E0>, True, 1)]
 COMM consumption: out_idx=0 in_idx=1 channel=CharlieRequest values=[]
 Attempted to apply [Comm] rule: applied=True, new_proc=Charlie Response().David Request̅⟨⟩.David Response().0 || Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=Communication channel(Charlie Request̅)(Communication message: )
-Discrete reduction: Applied [Comm] rule (Communication channel(Charlie Request̅)(Communication message: ))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(Charlie Request̅)(Communication message: ))
 Check process termination: Charlie Response().David Request̅⟨⟩.David Response().0 || Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0
-
---- Step 4 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=Charlie Response().David Request̅⟨⟩.David Response().0 || Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=Charlie Response().David Request̅⟨⟩.David Response().0 || Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=Charlie Response().David Request̅⟨⟩.David Response().0 || Charlie Response̅⟨⟩.0 || David Request().David Response̅⟨⟩.0, log=None
-input process: 2,[(0, <hpc.PrefixProcess object at 0x000001AEFEDD6890>, <hpc.PrefixProcess object at 0x000001AEFEDD6890>, False, -1), (2, <hpc.PrefixProcess object at 0x000001AEFEDD7C70>, <hpc.PrefixProcess object at 0x000001AEFEDD7C70>, False, -1)]，output process: 1,[(1, <hpc.PrefixProcess object at 0x000001AEFEDD5990>, <hpc.PrefixProcess object at 0x000001AEFEDD5990>, False, -1)]
-output variable list: []
-output expression evaluation result: valid=True, values=[]
+input process: 2,[(0, <hpc.PrefixProcess object at 0x0000025AA77E6E10>, <hpc.PrefixProcess object at 0x0000025AA77E6E10>, False, -1), (2, <hpc.PrefixProcess object at 0x0000025AA77E4D70>, <hpc.PrefixProcess object at 0x0000025AA77E4D70>, False, -1)]，output process: 1,[(1, <hpc.PrefixProcess object at 0x0000025AA77E6000>, <hpc.PrefixProcess object at 0x0000025AA77E6000>, False, -1)]
 COMM consumption: out_idx=1 in_idx=0 channel=CharlieResponse values=[]
 Attempted to apply [Comm] rule: applied=True, new_proc=David Request̅⟨⟩.David Response().0 || David Request().David Response̅⟨⟩.0, log=Communication channel(Charlie Response̅)(Communication message: )
-Discrete reduction: Applied [Comm] rule (Communication channel(Charlie Response̅)(Communication message: ))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(Charlie Response̅)(Communication message: ))
 Check process termination: David Request̅⟨⟩.David Response().0 || David Request().David Response̅⟨⟩.0
-
---- Step 5 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=David Request̅⟨⟩.David Response().0 || David Request().David Response̅⟨⟩.0, log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=David Request̅⟨⟩.David Response().0 || David Request().David Response̅⟨⟩.0, log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=David Request̅⟨⟩.David Response().0 || David Request().David Response̅⟨⟩.0, log=None
-input process: 1,[(1, <hpc.PrefixProcess object at 0x000001AEFED96BC0>, <hpc.PrefixProcess object at 0x000001AEFED96BC0>, False, -1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x000001AEFEDD7DC0>, <hpc.PrefixProcess object at 0x000001AEFEDD7DC0>, False, -1)]
-output variable list: []
-output expression evaluation result: valid=True, values=[]
+input process: 1,[(1, <hpc.PrefixProcess object at 0x0000025AA7E54350>, <hpc.PrefixProcess object at 0x0000025AA7E54350>, False, -1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x0000025AA7E55A60>, <hpc.PrefixProcess object at 0x0000025AA7E55A60>, False, -1)]
 COMM consumption: out_idx=0 in_idx=1 channel=DavidRequest values=[]
 Attempted to apply [Comm] rule: applied=True, new_proc=David Response().0 || David Response̅⟨⟩.0, log=Communication channel(David Request̅)(Communication message: )
-Discrete reduction: Applied [Comm] rule (Communication channel(David Request̅)(Communication message: ))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(David Request̅)(Communication message: ))
 Check process termination: David Response().0 || David Response̅⟨⟩.0
-
---- Step 6 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=David Response().0 || David Response̅⟨⟩.0, log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=David Response().0 || David Response̅⟨⟩.0, log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=David Response().0 || David Response̅⟨⟩.0, log=None
-input process: 1,[(0, <hpc.PrefixProcess object at 0x000001AEFEDD5660>, <hpc.PrefixProcess object at 0x000001AEFEDD5660>, False, -1)]，output process: 1,[(1, <hpc.PrefixProcess object at 0x000001AEFEDD5990>, <hpc.PrefixProcess object at 0x000001AEFEDD5990>, False, -1)]
-output variable list: []
-output expression evaluation result: valid=True, values=[]
+input process: 1,[(0, <hpc.PrefixProcess object at 0x0000025AA7E5A270>, <hpc.PrefixProcess object at 0x0000025AA7E5A270>, False, -1)]，output process: 1,[(1, <hpc.PrefixProcess object at 0x0000025AA7E5B5F0>, <hpc.PrefixProcess object at 0x0000025AA7E5B5F0>, False, -1)]
 COMM consumption: out_idx=1 in_idx=0 channel=DavidResponse values=[]
 Attempted to apply [Comm] rule: applied=True, new_proc=0, log=Communication channel(David Response̅)(Communication message: )
-Discrete reduction: Applied [Comm] rule (Communication channel(David Response̅)(Communication message: ))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(David Response̅)(Communication message: ))
 Check process termination: 0
-System terminated
-=== Simulation completed: 6 steps, total time 0.000000 seconds ===
+=== Quiescent: 6 steps, total time 0 seconds ===

@@ -1,6 +1,6 @@
 # Step log
 
-=== STEP 1 time: 0.000000 ===
+=== STEP 0 time: 0.000000 ===
   [0] C: {0 | t_dot=1 & t<0.5, {}}.offsetSample̅⟨13⟩.clock(t_11).[(t_11-0.5) % 1.0 == 0].finish̅⟨⟩.0
   [1] C: {0 | t'_dot=1 & t'<0.5, {}}.offsetSample(x).clock(t_12).[(t_12-0.5) % 1.0 == 0].finish().0
   [2] C: {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
@@ -8,7 +8,7 @@ Process counts: M=0, C=3, R=0, Other=0
 ================================
 
 
-=== STEP 2 time: 0.100000 ===
+=== STEP 1 time: 0.100000 ===
   [0] C: {0.10000000000000002 | t_dot=1 & t<0.5, {}}.offsetSample̅⟨13⟩.clock(t_11).[(t_11-0.5) % 1.0 == 0].finish̅⟨⟩.0
   [1] C: {0.10000000000000002 | t'_dot=1 & t'<0.5, {}}.offsetSample(x).clock(t_12).[(t_12-0.5) % 1.0 == 0].finish().0
   [2] C: {0.10000000000000002 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
@@ -16,7 +16,7 @@ Process counts: M=0, C=3, R=0, Other=0
 ================================
 
 
-=== STEP 3 time: 0.200000 ===
+=== STEP 2 time: 0.200000 ===
   [0] C: {0.20000000000000004 | t_dot=1 & t<0.5, {}}.offsetSample̅⟨13⟩.clock(t_11).[(t_11-0.5) % 1.0 == 0].finish̅⟨⟩.0
   [1] C: {0.20000000000000004 | t'_dot=1 & t'<0.5, {}}.offsetSample(x).clock(t_12).[(t_12-0.5) % 1.0 == 0].finish().0
   [2] C: {0.20000000000000004 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
@@ -24,7 +24,7 @@ Process counts: M=0, C=3, R=0, Other=0
 ================================
 
 
-=== STEP 4 time: 0.300000 ===
+=== STEP 3 time: 0.300000 ===
   [0] C: {0.30000000000000004 | t_dot=1 & t<0.5, {}}.offsetSample̅⟨13⟩.clock(t_11).[(t_11-0.5) % 1.0 == 0].finish̅⟨⟩.0
   [1] C: {0.30000000000000004 | t'_dot=1 & t'<0.5, {}}.offsetSample(x).clock(t_12).[(t_12-0.5) % 1.0 == 0].finish().0
   [2] C: {0.30000000000000004 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
@@ -32,7 +32,7 @@ Process counts: M=0, C=3, R=0, Other=0
 ================================
 
 
-=== STEP 5 time: 0.400000 ===
+=== STEP 4 time: 0.400000 ===
   [0] C: {0.4000000000000001 | t_dot=1 & t<0.5, {}}.offsetSample̅⟨13⟩.clock(t_11).[(t_11-0.5) % 1.0 == 0].finish̅⟨⟩.0
   [1] C: {0.4000000000000001 | t'_dot=1 & t'<0.5, {}}.offsetSample(x).clock(t_12).[(t_12-0.5) % 1.0 == 0].finish().0
   [2] C: {0.4000000000000001 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
@@ -40,56 +40,56 @@ Process counts: M=0, C=3, R=0, Other=0
 ================================
 
 
-=== STEP 6 time: 0.500000 ===
+=== STEP 5 time: 0.500000 ===
   [0] M: offsetSample̅⟨13⟩.clock(t_11).[(t_11-0.5) % 1.0 == 0].finish̅⟨⟩.0
   [1] M: offsetSample(x).clock(t_12).[(t_12-0.5) % 1.0 == 0].finish().0
-  [2] C: {0.5000000000000001 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
+  [2] C: {0.49999999999999956 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
+Process counts: M=2, C=1, R=0, Other=0
+================================
+
+
+=== STEP 6 time: 0.500000 ===
+  [0] M: clock(t_11).[(t_11-0.5) % 1.0 == 0].finish̅⟨⟩.0
+  [1] M: clock(t_12).[(t_12-0.5) % 1.0 == 0].finish().0
+  [2] C: {0.49999999999999956 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
 Process counts: M=2, C=1, R=0, Other=0
 ================================
 
 
 === STEP 7 time: 0.500000 ===
-  [0] M: clock(t_11).[(t_11-0.5) % 1.0 == 0].finish̅⟨⟩.0
+  [0] M: [(0.5-0.5) % 1.0 == 0].finish̅⟨⟩.0
   [1] M: clock(t_12).[(t_12-0.5) % 1.0 == 0].finish().0
-  [2] C: {0.5000000000000001 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
+  [2] C: {0.49999999999999956 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
 Process counts: M=2, C=1, R=0, Other=0
 ================================
 
 
 === STEP 8 time: 0.500000 ===
-  [0] M: [(0.5-0.5) % 1.0 == 0].finish̅⟨⟩.0
+  [0] M: finish̅⟨⟩.0
   [1] M: clock(t_12).[(t_12-0.5) % 1.0 == 0].finish().0
-  [2] C: {0.5000000000000001 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
+  [2] C: {0.49999999999999956 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
 Process counts: M=2, C=1, R=0, Other=0
 ================================
 
 
 === STEP 9 time: 0.500000 ===
   [0] M: finish̅⟨⟩.0
-  [1] M: clock(t_12).[(t_12-0.5) % 1.0 == 0].finish().0
-  [2] C: {0.5000000000000001 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
+  [1] M: [(0.5-0.5) % 1.0 == 0].finish().0
+  [2] C: {0.49999999999999956 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
 Process counts: M=2, C=1, R=0, Other=0
 ================================
 
 
 === STEP 10 time: 0.500000 ===
   [0] M: finish̅⟨⟩.0
-  [1] M: [(0.5-0.5) % 1.0 == 0].finish().0
-  [2] C: {0.5000000000000001 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
-Process counts: M=2, C=1, R=0, Other=0
-================================
-
-
-=== STEP 11 time: 0.500000 ===
-  [0] M: finish̅⟨⟩.0
   [1] M: finish().0
-  [2] C: {0.5000000000000001 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
+  [2] C: {0.49999999999999956 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
 Process counts: M=2, C=1, R=0, Other=0
 ================================
 
 
 === STEP 11 time: 0.500000 ===
-  [0] C: {0.5000000000000001 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
+  [0] C: {0.49999999999999956 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
 Process counts: M=0, C=1, R=0, Other=0
 ================================
 

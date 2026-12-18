@@ -1,93 +1,64 @@
 # HpC simulation event log
-=== Starting HPC continuous process simulation ===
 Collected named definition[0]: Alice
 Collected named definition[1]: Bob
 Collected named definition[2]: System
 Protecting Sum process during canonical form conversion
 Protecting Sum process during canonical form conversion
-
---- Step 1 ---
+Check process termination: ⟨x:=1⟩.([x > 0].alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 + [(¬x > 0)].alt2_1_Bob⟨⟩.finalize̅⟨⟩.0) || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0)
 ASSIGN expansion: idx=0, var=x, expr=1, fresh=x''''
 Protecting Sum process during canonical form conversion
 Protecting Sum process during canonical form conversion
 Attempted to apply [Assign-Expand] rule: applied=True, new_proc=x''''⟨1⟩.x''''(x).([x > 0].alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 + [(¬x > 0)].alt2_1_Bob⟨⟩.finalize̅⟨⟩.0) || x''''(y).x''''⟨y⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0), log=x:=1 via x''''
-Discrete reduction: Applied [Assign-Expand] rule (x:=1 via x'''')
+t=0 Discrete reduction: Applied [Assign-Expand] rule (x:=1 via x'''')
 Check process termination: x''''⟨1⟩.x''''(x).([x > 0].alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 + [(¬x > 0)].alt2_1_Bob⟨⟩.finalize̅⟨⟩.0) || x''''(y).x''''⟨y⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0)
-
---- Step 2 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=x''''⟨1⟩.x''''(x).([x > 0].alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 + [(¬x > 0)].alt2_1_Bob⟨⟩.finalize̅⟨⟩.0) || x''''(y).x''''⟨y⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0), log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=x''''⟨1⟩.x''''(x).([x > 0].alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 + [(¬x > 0)].alt2_1_Bob⟨⟩.finalize̅⟨⟩.0) || x''''(y).x''''⟨y⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0), log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=x''''⟨1⟩.x''''(x).([x > 0].alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 + [(¬x > 0)].alt2_1_Bob⟨⟩.finalize̅⟨⟩.0) || x''''(y).x''''⟨y⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0), log=None
-input process: 3,[(1, <hpc.PrefixProcess object at 0x000001AEFEE004C0>, <hpc.PrefixProcess object at 0x000001AEFEE004C0>, False, -1), (2, <hpc.Sum object at 0x000001AEFEE00520>, <hpc.PrefixProcess object at 0x000001AEFEE00610>, True, 0), (2, <hpc.Sum object at 0x000001AEFEE00520>, <hpc.PrefixProcess object at 0x000001AEFEE006D0>, True, 1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x000001AEFEE00400>, <hpc.PrefixProcess object at 0x000001AEFEE00400>, False, -1)]
-output variable list: [<expr.Var object at 0x000001AEFED97C40>]
-evaluate output expression: 1 -> val=1, missing=set()
-communication injection: x = 1
-output expression evaluation result: valid=True, values=[1]
+input process: 3,[(1, <hpc.PrefixProcess object at 0x0000025AA77ABA70>, <hpc.PrefixProcess object at 0x0000025AA77ABA70>, False, -1), (2, <hpc.Sum object at 0x0000025AA77ABEC0>, <hpc.PrefixProcess object at 0x0000025AA77AB4D0>, True, 0), (2, <hpc.Sum object at 0x0000025AA77ABEC0>, <hpc.PrefixProcess object at 0x0000025AA77ABD70>, True, 1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x0000025AA77AAEA0>, <hpc.PrefixProcess object at 0x0000025AA77AAEA0>, False, -1)]
 Protecting Sum process during canonical form conversion
 Protecting Sum process during canonical form conversion
 COMM consumption: out_idx=0 in_idx=1 channel=x values=[1]
 Attempted to apply [Comm] rule: applied=True, new_proc=x''''(x).([x > 0].alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 + [(¬x > 0)].alt2_1_Bob⟨⟩.finalize̅⟨⟩.0) || x''''⟨1⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0), log=Communication channel(x'''')(Communication message: 1)
-Discrete reduction: Applied [Comm] rule (Communication channel(x'''')(Communication message: 1))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(x'''')(Communication message: 1))
 Check process termination: x''''(x).([x > 0].alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 + [(¬x > 0)].alt2_1_Bob⟨⟩.finalize̅⟨⟩.0) || x''''⟨1⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0)
-
---- Step 3 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=x''''(x).([x > 0].alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 + [(¬x > 0)].alt2_1_Bob⟨⟩.finalize̅⟨⟩.0) || x''''⟨1⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0), log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=x''''(x).([x > 0].alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 + [(¬x > 0)].alt2_1_Bob⟨⟩.finalize̅⟨⟩.0) || x''''⟨1⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0), log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=x''''(x).([x > 0].alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 + [(¬x > 0)].alt2_1_Bob⟨⟩.finalize̅⟨⟩.0) || x''''⟨1⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0), log=None
-input process: 3,[(0, <hpc.PrefixProcess object at 0x000001AEFED95F00>, <hpc.PrefixProcess object at 0x000001AEFED95F00>, False, -1), (2, <hpc.Sum object at 0x000001AEFED95750>, <hpc.PrefixProcess object at 0x000001AEFED96560>, True, 0), (2, <hpc.Sum object at 0x000001AEFED95750>, <hpc.PrefixProcess object at 0x000001AEFED95E10>, True, 1)]，output process: 1,[(1, <hpc.PrefixProcess object at 0x000001AEFED961A0>, <hpc.PrefixProcess object at 0x000001AEFED961A0>, False, -1)]
-output variable list: ['1']
-evaluate output expression: 1 -> val=1, missing=set()
-communication injection: x = 1
-output expression evaluation result: valid=True, values=[1]
+input process: 3,[(0, <hpc.PrefixProcess object at 0x0000025AA77AB110>, <hpc.PrefixProcess object at 0x0000025AA77AB110>, False, -1), (2, <hpc.Sum object at 0x0000025AA77AB800>, <hpc.PrefixProcess object at 0x0000025AA77AB5F0>, True, 0), (2, <hpc.Sum object at 0x0000025AA77AB800>, <hpc.PrefixProcess object at 0x0000025AA77AAD50>, True, 1)]，output process: 1,[(1, <hpc.PrefixProcess object at 0x0000025AA77ABC20>, <hpc.PrefixProcess object at 0x0000025AA77ABC20>, False, -1)]
 Protecting Sum process during canonical form conversion
 Protecting Sum process during canonical form conversion
 COMM consumption: out_idx=1 in_idx=0 channel=x values=[1]
 Attempted to apply [Comm] rule: applied=True, new_proc=([1 > 0].alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 + [(¬1 > 0)].alt2_1_Bob⟨⟩.finalize̅⟨⟩.0) || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0), log=Communication channel(x'''')(Communication message: 1)
-Discrete reduction: Applied [Comm] rule (Communication channel(x'''')(Communication message: 1))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(x'''')(Communication message: 1))
 Check process termination: ([1 > 0].alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 + [(¬1 > 0)].alt2_1_Bob⟨⟩.finalize̅⟨⟩.0) || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0)
-
---- Step 4 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=([1 > 0].alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 + [(¬1 > 0)].alt2_1_Bob⟨⟩.finalize̅⟨⟩.0) || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0), log=None
 Protecting Sum process during canonical form conversion
 PASS rule applied: idx=0 msg=Condition satisfied: 1 > 0
 Attempted to apply [Pass] rule: applied=True, new_proc=alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0), log=Condition satisfied: 1 > 0
-Discrete reduction: Applied [Pass] rule (Condition satisfied: 1 > 0)
+t=0 Discrete reduction: Applied [Pass] rule (Condition satisfied: 1 > 0)
 Check process termination: alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0)
-
---- Step 5 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0), log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0), log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=alt1_1_Bob⟨⟩.send̅⟨⟩.finalize̅⟨⟩.0 || (alt1_1_Bob().send().finalize().0 + alt2_1_Bob().finalize().0), log=None
-input process: 2,[(1, <hpc.Sum object at 0x000001AEFED94A90>, <hpc.PrefixProcess object at 0x000001AEFED96650>, True, 0), (1, <hpc.Sum object at 0x000001AEFED94A90>, <hpc.PrefixProcess object at 0x000001AEFED943A0>, True, 1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x000001AEFED971C0>, <hpc.PrefixProcess object at 0x000001AEFED971C0>, False, -1)]
-output variable list: []
-output expression evaluation result: valid=True, values=[]
+input process: 2,[(1, <hpc.Sum object at 0x0000025AA77F0560>, <hpc.PrefixProcess object at 0x0000025AA780A480>, True, 0), (1, <hpc.Sum object at 0x0000025AA77F0560>, <hpc.PrefixProcess object at 0x0000025AA780AC60>, True, 1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x0000025AA77F1280>, <hpc.PrefixProcess object at 0x0000025AA77F1280>, False, -1)]
 COMM consumption: out_idx=0 in_idx=1 channel=alt1_1_Bob values=[]
 Attempted to apply [Comm] rule: applied=True, new_proc=send̅⟨⟩.finalize̅⟨⟩.0 || send().finalize().0, log=Communication channel(alt1_1_Bob)(Communication message: )
-Discrete reduction: Applied [Comm] rule (Communication channel(alt1_1_Bob)(Communication message: ))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(alt1_1_Bob)(Communication message: ))
 Check process termination: send̅⟨⟩.finalize̅⟨⟩.0 || send().finalize().0
-
---- Step 6 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=send̅⟨⟩.finalize̅⟨⟩.0 || send().finalize().0, log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=send̅⟨⟩.finalize̅⟨⟩.0 || send().finalize().0, log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=send̅⟨⟩.finalize̅⟨⟩.0 || send().finalize().0, log=None
-input process: 1,[(1, <hpc.PrefixProcess object at 0x000001AEFED96F20>, <hpc.PrefixProcess object at 0x000001AEFED96F20>, False, -1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x000001AEFED97010>, <hpc.PrefixProcess object at 0x000001AEFED97010>, False, -1)]
-output variable list: []
-output expression evaluation result: valid=True, values=[]
+input process: 1,[(1, <hpc.PrefixProcess object at 0x0000025AA7E50EC0>, <hpc.PrefixProcess object at 0x0000025AA7E50EC0>, False, -1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x0000025AA7E52330>, <hpc.PrefixProcess object at 0x0000025AA7E52330>, False, -1)]
 COMM consumption: out_idx=0 in_idx=1 channel=send values=[]
 Attempted to apply [Comm] rule: applied=True, new_proc=finalize̅⟨⟩.0 || finalize().0, log=Communication channel(send̅)(Communication message: )
-Discrete reduction: Applied [Comm] rule (Communication channel(send̅)(Communication message: ))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(send̅)(Communication message: ))
 Check process termination: finalize̅⟨⟩.0 || finalize().0
-
---- Step 7 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=finalize̅⟨⟩.0 || finalize().0, log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=finalize̅⟨⟩.0 || finalize().0, log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=finalize̅⟨⟩.0 || finalize().0, log=None
-input process: 1,[(1, <hpc.PrefixProcess object at 0x000001AEFED96F80>, <hpc.PrefixProcess object at 0x000001AEFED96F80>, False, -1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x000001AEFED96A40>, <hpc.PrefixProcess object at 0x000001AEFED96A40>, False, -1)]
-output variable list: []
-output expression evaluation result: valid=True, values=[]
+input process: 1,[(1, <hpc.PrefixProcess object at 0x0000025AA77F11C0>, <hpc.PrefixProcess object at 0x0000025AA77F11C0>, False, -1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x0000025AA77F0560>, <hpc.PrefixProcess object at 0x0000025AA77F0560>, False, -1)]
 COMM consumption: out_idx=0 in_idx=1 channel=finalize values=[]
 Attempted to apply [Comm] rule: applied=True, new_proc=0, log=Communication channel(finalize̅)(Communication message: )
-Discrete reduction: Applied [Comm] rule (Communication channel(finalize̅)(Communication message: ))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(finalize̅)(Communication message: ))
 Check process termination: 0
-System terminated
-=== Simulation completed: 7 steps, total time 0.000000 seconds ===
+=== Quiescent: 7 steps, total time 0 seconds ===

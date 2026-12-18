@@ -1,71 +1,50 @@
 # HpC simulation event log
-=== Starting HPC continuous process simulation ===
 Collected named definition[0]: Alice
 Collected named definition[1]: Bob
 Collected named definition[2]: GlobalClock
 Collected named definition[3]: System
 Initialized allocation constant: windowed=9
-
---- Step 1 ---
+Check process termination: windowed̅⟨9⟩.clock(t_7).[0.0 <= t_7 and t_7 <= 1.0].finish̅⟨⟩.0 || windowed(x).clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=windowed̅⟨9⟩.clock(t_7).[0.0 <= t_7 and t_7 <= 1.0].finish̅⟨⟩.0 || windowed(x).clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=windowed̅⟨9⟩.clock(t_7).[0.0 <= t_7 and t_7 <= 1.0].finish̅⟨⟩.0 || windowed(x).clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=windowed̅⟨9⟩.clock(t_7).[0.0 <= t_7 and t_7 <= 1.0].finish̅⟨⟩.0 || windowed(x).clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
-input process: 1,[(1, <hpc.PrefixProcess object at 0x000001AEFEDD4AF0>, <hpc.PrefixProcess object at 0x000001AEFEDD4AF0>, False, -1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x000001AEFEDF01F0>, <hpc.PrefixProcess object at 0x000001AEFEDF01F0>, False, -1)]
-output variable list: ['9']
-evaluate output expression: 9 -> val=9, missing=set()
-communication injection: windowed = 9
-output expression evaluation result: valid=True, values=[9]
+input process: 1,[(1, <hpc.PrefixProcess object at 0x0000025AA7E73590>, <hpc.PrefixProcess object at 0x0000025AA7E73590>, False, -1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x0000025AA7E70530>, <hpc.PrefixProcess object at 0x0000025AA7E70530>, False, -1)]
 COMM consumption: out_idx=0 in_idx=1 channel=windowed values=[9]
 Attempted to apply [Comm] rule: applied=True, new_proc=clock(t_7).[0.0 <= t_7 and t_7 <= 1.0].finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=Communication channel(windowed̅)(Communication message: 9)
-Discrete reduction: Applied [Comm] rule (Communication channel(windowed̅)(Communication message: 9))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(windowed̅)(Communication message: 9))
 Check process termination: clock(t_7).[0.0 <= t_7 and t_7 <= 1.0].finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
-
---- Step 2 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=clock(t_7).[0.0 <= t_7 and t_7 <= 1.0].finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=clock(t_7).[0.0 <= t_7 and t_7 <= 1.0].finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=clock(t_7).[0.0 <= t_7 and t_7 <= 1.0].finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
-input process: 2,[(0, <hpc.PrefixProcess object at 0x000001AEFEDD46D0>, <hpc.PrefixProcess object at 0x000001AEFEDD46D0>, False, -1), (1, <hpc.PrefixProcess object at 0x000001AEFEDD4940>, <hpc.PrefixProcess object at 0x000001AEFEDD4940>, False, -1)]，output process: 0,[]
+input process: 2,[(0, <hpc.PrefixProcess object at 0x0000025AA7E72330>, <hpc.PrefixProcess object at 0x0000025AA7E72330>, False, -1), (1, <hpc.PrefixProcess object at 0x0000025AA7E72D50>, <hpc.PrefixProcess object at 0x0000025AA7E72D50>, False, -1)]，output process: 0,[]
 Attempted to apply [Comm] rule: applied=False, new_proc=clock(t_7).[0.0 <= t_7 and t_7 <= 1.0].finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
 Attempted to apply [Sense] rule: applied=True, new_proc=[0.0 <= 0 and 0 <= 1.0].finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=Sense channel matched (clock) value=0
-Discrete reduction: Applied [Sense] rule (Sense channel matched (clock) value=0)
+t=0 Discrete reduction: Applied [Sense] rule (Sense channel matched (clock) value=0)
 Check process termination: [0.0 <= 0 and 0 <= 1.0].finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
-
---- Step 3 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=[0.0 <= 0 and 0 <= 1.0].finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
 PASS rule applied: idx=0 msg=Condition satisfied: 0.0 <= 0 and 0 <= 1.0
 Attempted to apply [Pass] rule: applied=True, new_proc=finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=Condition satisfied: 0.0 <= 0 and 0 <= 1.0
-Discrete reduction: Applied [Pass] rule (Condition satisfied: 0.0 <= 0 and 0 <= 1.0)
+t=0 Discrete reduction: Applied [Pass] rule (Condition satisfied: 0.0 <= 0 and 0 <= 1.0)
 Check process termination: finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
-
---- Step 4 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
-input process: 1,[(1, <hpc.PrefixProcess object at 0x000001AEFEDF3CD0>, <hpc.PrefixProcess object at 0x000001AEFEDF3CD0>, False, -1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x000001AEFEDBD000>, <hpc.PrefixProcess object at 0x000001AEFEDBD000>, False, -1)]
-output variable list: []
-output expression evaluation result: valid=True, values=[]
+input process: 1,[(1, <hpc.PrefixProcess object at 0x0000025AA7E71550>, <hpc.PrefixProcess object at 0x0000025AA7E71550>, False, -1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x0000025AA7E72330>, <hpc.PrefixProcess object at 0x0000025AA7E72330>, False, -1)]
 Attempted to apply [Comm] rule: applied=False, new_proc=finish̅⟨⟩.0 || clock(t_8).[0.0 <= t_8 and t_8 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
 Attempted to apply [Sense] rule: applied=True, new_proc=finish̅⟨⟩.0 || [0.0 <= 0 and 0 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=Sense channel matched (clock) value=0
-Discrete reduction: Applied [Sense] rule (Sense channel matched (clock) value=0)
+t=0 Discrete reduction: Applied [Sense] rule (Sense channel matched (clock) value=0)
 Check process termination: finish̅⟨⟩.0 || [0.0 <= 0 and 0 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
-
---- Step 5 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=finish̅⟨⟩.0 || [0.0 <= 0 and 0 <= 1.0].finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
 PASS rule applied: idx=1 msg=Condition satisfied: 0.0 <= 0 and 0 <= 1.0
 Attempted to apply [Pass] rule: applied=True, new_proc=finish̅⟨⟩.0 || finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=Condition satisfied: 0.0 <= 0 and 0 <= 1.0
-Discrete reduction: Applied [Pass] rule (Condition satisfied: 0.0 <= 0 and 0 <= 1.0)
+t=0 Discrete reduction: Applied [Pass] rule (Condition satisfied: 0.0 <= 0 and 0 <= 1.0)
 Check process termination: finish̅⟨⟩.0 || finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
-
---- Step 6 ---
 Attempted to apply [Assign-Expand] rule: applied=False, new_proc=finish̅⟨⟩.0 || finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
 Attempted to apply [Pass] rule: applied=False, new_proc=finish̅⟨⟩.0 || finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
 Attempted to apply [Stop] rule: applied=False, new_proc=finish̅⟨⟩.0 || finish().0 || {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=None
-input process: 1,[(1, <hpc.PrefixProcess object at 0x000001AEFEDF3160>, <hpc.PrefixProcess object at 0x000001AEFEDF3160>, False, -1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x000001AEFEDBD000>, <hpc.PrefixProcess object at 0x000001AEFEDBD000>, False, -1)]
-output variable list: []
-output expression evaluation result: valid=True, values=[]
+input process: 1,[(1, <hpc.PrefixProcess object at 0x0000025AA7E72330>, <hpc.PrefixProcess object at 0x0000025AA7E72330>, False, -1)]，output process: 1,[(0, <hpc.PrefixProcess object at 0x0000025AA7E71550>, <hpc.PrefixProcess object at 0x0000025AA7E71550>, False, -1)]
 COMM consumption: out_idx=0 in_idx=1 channel=finish values=[]
 Attempted to apply [Comm] rule: applied=True, new_proc={0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0, log=Communication channel(finish̅)(Communication message: )
-Discrete reduction: Applied [Comm] rule (Communication channel(finish̅)(Communication message: ))
+t=0 Discrete reduction: Applied [Comm] rule (Communication channel(finish̅)(Communication message: ))
 Check process termination: {0 | clock_dot=1 & clock<1000000.0, {clock̅}}.0
-System terminated
-=== Simulation completed: 6 steps, total time 0.000000 seconds ===
+=== Quiescent: 6 steps, total time 0 seconds ===

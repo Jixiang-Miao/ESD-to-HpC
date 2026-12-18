@@ -47,8 +47,7 @@ This project implements a tool for automatically translating Extended Sequence D
    python FAC/run_cases.py
    python FAC/plot.py
    ```
-![alt text](FAC\figures\handover.png)
-
+![alt text](image-1.png)
 ## Development Environment
 
 Python 3.9.18
